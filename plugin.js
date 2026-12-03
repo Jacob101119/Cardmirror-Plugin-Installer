@@ -1913,7 +1913,7 @@
     '.gate .input{text-align:center;font-size:16px}',
     '.gate .wide{width:100%;justify-content:center;margin-top:12px;padding:10px 13px}',
     '.gate .err{text-align:left}',
-    '.set{max-width:600px}',
+    '.set{width:100%}',
     '.set-sec{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:14px}',
     '.set-sec h3{margin:0 0 4px;font-size:14px}',
     '.set-sec p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.5}',
